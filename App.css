@@ -1,0 +1,54 @@
+.App {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #f2f4f8;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.container {
+  background: #fff;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  width: 380px;
+  text-align: center;
+}
+
+h1 {
+  color: #1a1a1a;
+  margin-bottom: 20px;
+}
+
+.dropdown,
+.input-box,
+.output-box {
+  width: 100%;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  padding: 12px;
+  margin-bottom: 15px;
+  font-size: 16px;
+}
+
+.translate-btn {
+  width: 100%;
+  background-color: #2d63ff;
+  color: white;
+  font-size: 18px;
+  border: none;
+  padding: 12px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.translate-btn:hover {
+  background-color: #1b49d4;
+}
+
+h3 {
+  text-align: left;
+  margin-bottom: 5px;
+}
